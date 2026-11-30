@@ -5,7 +5,7 @@ int main()
     int nums[100],i,n,j,swap;
     cout<<"enter number of elements : ";
     cin>>n;
-    cout<<"enter array : ";
+    cout<<"enter the array : ";
     for(i=0;i<n;i++)
     {
         cin>>nums[i];
