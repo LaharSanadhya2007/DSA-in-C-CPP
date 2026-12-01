@@ -3,7 +3,7 @@ using namespace std;
 int main()
 {
     int nums[100],i,n,j,swap;
-    cout<<"enter number of elements : ";
+    cout<<"enter number of element : ";
     cin>>n;
     cout<<"enter the array : ";
     for(i=0;i<n;i++)
