@@ -8,7 +8,7 @@ int main()
     E=5;
     first=-1;
     last=-1;
-    cout<<"enter the element to search: ";
+    cout<<"enter the element you want to search: ";
     cin>>target;
     while(B<=E)
     {
