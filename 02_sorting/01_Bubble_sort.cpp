@@ -23,7 +23,7 @@ int main()
     
         }
     }
-        cout << "Sorted array: ";
+        cout << "Sorted array : ";
 for(i=0; i<n; i++)
 {
     cout << "[" << nums[i] << "]";
