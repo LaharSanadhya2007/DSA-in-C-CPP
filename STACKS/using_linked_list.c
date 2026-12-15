@@ -16,11 +16,11 @@ void pop()
 {
     if(!top)
     {
-        printf("underflow");
+        printf("stack is underflow");
     }
     else{
         struct node * temp=top;
-        printf("popped =%d \n",top->data);
+        printf("popped element =%d \n",top->data);
         top=top->next;
         free(temp);
 
