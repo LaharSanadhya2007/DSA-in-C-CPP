@@ -27,10 +27,10 @@ void peek()
 {
     if(top==-1)
     {
-        printf("underflow");
+        printf("underflow stack");
     }
     else{
-        printf("peek element: %d\n",stack[top]);
+        printf("peek element : %d\n",stack[top]);
     }
 }
 void display()

@@ -20,7 +20,7 @@ void pop()
     }
     else{
         struct node * temp=top;
-        printf("popped element =%d \n",top->data);
+        printf("popped element is =%d \n",top->data);
         top=top->next;
         free(temp);
 
