@@ -30,7 +30,7 @@ void peek()
         printf("underflow stack");
     }
     else{
-        printf("peek element : %d\n",stack[top]);
+        printf("the peek element is: %d\n",stack[top]);
     }
 }
 void display()
