@@ -24,10 +24,10 @@ int main()
         }
     }
     avg=(float)sum/n;
-    printf("addition= %d\n",sum);
-    printf("maximum= %d\n",max);
-    printf("minimum= %d\n",min);
-    printf("average= %f\n",avg);
+    printf("addition = %d\n",sum);
+    printf("maximum = %d\n",max);
+    printf("minimum = %d\n",min);
+    printf("average = %f\n",avg);
 
 return 0;
 
