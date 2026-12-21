@@ -28,7 +28,7 @@ int main()
 {
     struct node *head=NULL,*ptr;
     int n,i,info;
-    printf("enter no. of node: ");
+    printf("enter number of node: ");
     scanf("%d",&n);
     for(i=0;i<n;i++)
     {
