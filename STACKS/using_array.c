@@ -6,7 +6,7 @@ void push(int value)
 {
     if(top==MAX-1)
     {
-        printf("overflow");
+        printf("stack overflow");
     }
     else
     {
@@ -27,10 +27,10 @@ void peek()
 {
     if(top==-1)
     {
-        printf("underflow stack");
+        printf("underflow stack ");
     }
     else{
-        printf("the peek element is: %d\n",stack[top]);
+        printf("the peek element is : %d\n",stack[top]);
     }
 }
 void display()
