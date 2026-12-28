@@ -9,7 +9,7 @@ int main()
     {
         scanf("%d",&arr[i]);
     }
-    printf("enter the position : ");
+    printf("enter the position: ");
     scanf("%d",&pos);
     printf("enter the element: ");
     scanf("%d",&val);
