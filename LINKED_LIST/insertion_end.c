@@ -37,7 +37,7 @@ int main()
         head =insert_end(head,info);
     }
 ptr=head;
-printf("linked list:");
+printf("linked list :");
 while(ptr!=NULL)
 {
     printf("%d ->",ptr->data);
